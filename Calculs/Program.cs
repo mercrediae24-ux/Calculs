@@ -23,6 +23,7 @@ namespace Calculs
             {
                 // affiche le menu et saisi le choix
                 Console.WriteLine("Addition ....................... 1");
+                //5555
                 Console.WriteLine("Multiplication ................. 2");
                 Console.WriteLine("div ................. 3");
                 Console.WriteLine("Quitter ........................ 0");
@@ -77,6 +78,25 @@ namespace Calculs
                                 Console.WriteLine("Saisissez un entier");
                             }
                         }
+                        break;
+                    case "3": // multiplication
+                        // saisie de la réponse
+                        correct = false;
+                        while (!correct)
+                        {
+                            try
+                            {
+                                Console.Write(val1 + " x " + val2 + " = ");
+                                reponse = int.Parse(Console.ReadLine());
+                                correct = true;
+                            }
+                            catch
+                            {
+                                Console.WriteLine("Saisissez un entier");
+                            }
+                        }
+
+
                         // comparaison avec la réponse
                         solution = val1 * val2;
                         if (reponse == solution)
