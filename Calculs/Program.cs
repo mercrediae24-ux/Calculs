@@ -24,15 +24,17 @@ namespace Calculs
                 // affiche le menu et saisi le choix
                 Console.WriteLine("Addition ....................... 1");
                 Console.WriteLine("Multiplication ................. 2");
+                Console.WriteLine("div ................. 3");
                 Console.WriteLine("Quitter ........................ 0");
                 Console.Write("Choix :                          ");
                 choix = Console.ReadLine();
-                // traitement des choix
-                switch (choix)
+                // traitement des choixdiv
+                val1 = rand.Next(1, 10);
+
+                val2 = rand.Next(1, 10);
+                switch (choix) // traitement du choix
                 {
                     case "1": // addition
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
@@ -60,8 +62,6 @@ namespace Calculs
                         }
                         break;
                     case "2": // multiplication
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
