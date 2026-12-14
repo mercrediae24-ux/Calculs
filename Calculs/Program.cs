@@ -23,16 +23,19 @@ namespace Calculs
             {
                 // affiche le menu et saisi le choix
                 Console.WriteLine("Addition ....................... 1");
+                //5555
                 Console.WriteLine("Multiplication ................. 2");
+                Console.WriteLine("div ................. 3");
                 Console.WriteLine("Quitter ........................ 0");
                 Console.Write("Choix :                          ");
                 choix = Console.ReadLine();
-                // traitement des choix
-                switch (choix)
+                // traitement des choixdiv
+                val1 = rand.Next(1, 10);
+
+                val2 = rand.Next(1, 10);
+                switch (choix) // traitement du choix
                 {
                     case "1": // addition
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
@@ -60,8 +63,6 @@ namespace Calculs
                         }
                         break;
                     case "2": // multiplication
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
@@ -77,6 +78,25 @@ namespace Calculs
                                 Console.WriteLine("Saisissez un entier");
                             }
                         }
+                        break;
+                    case "3": // multiplication
+                        // saisie de la réponse
+                        correct = false;
+                        while (!correct)
+                        {
+                            try
+                            {
+                                Console.Write(val1 + " x " + val2 + " = ");
+                                reponse = int.Parse(Console.ReadLine());
+                                correct = true;
+                            }
+                            catch
+                            {
+                                Console.WriteLine("Saisissez un entier");
+                            }
+                        }
+
+
                         // comparaison avec la réponse
                         solution = val1 * val2;
                         if (reponse == solution)
